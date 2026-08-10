@@ -1,0 +1,15 @@
+{
+  "appId": "com.mindset7.sistemaconferencia.alertas",
+  "appName": "Alertas Lite",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "backgroundColor": "#0f172a"
+    }
+  }
+}

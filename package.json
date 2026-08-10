@@ -1,0 +1,20 @@
+{
+  "name": "sistema-conferencia-alertas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Aplicativo espelho mobile para alertas do Sistema de Conferencia.",
+  "scripts": {
+    "cap:add:android": "cap add android",
+    "cap:sync": "cap sync android",
+    "build:android": "npm run cap:sync && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.1",
+    "@capacitor/app": "^6.0.2",
+    "@capacitor/core": "^6.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.2.1"
+  }
+}
